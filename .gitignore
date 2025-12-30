@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+nlq-env/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Database files (auto-generated)
+*.db
+*.sqlite
+*.sqlite3
+superstore.db
+
+# CSV files (auto-downloaded)
+*.csv
+Sample_Superstore.csv
+
+# Query history (user data)
+query_history.json
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Test outputs
+test_results/
+*.test
+
+# OS
+Thumbs.db
